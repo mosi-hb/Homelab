@@ -17,6 +17,7 @@ A self-hosted homelab running on a Contabo VPS, hosts any needed services along 
 | Caddy             | Reverse proxy and HTTPS                         |
 | Cloudflare        | DNS and domain management                       |
 | Obsidian LiveSync | Real-time note syncing between multiple devices |
+| Stirling PDF      | PDF file editor                                 |
 | Uptime Kuma       | Uptime monitoring                               |
 | WireGuard         | VPN access                                      |
 
@@ -25,4 +26,3 @@ A self-hosted homelab running on a Contabo VPS, hosts any needed services along 
 
 - [x] Uptime monitoring
 - [ ] Adblocking
-- [ ] Cloud storage
