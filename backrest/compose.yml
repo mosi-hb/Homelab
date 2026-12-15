@@ -12,6 +12,7 @@ services:
       - /var/lib/docker/volumes/obsidian-livesync_couchdb-data/_data:/obsidian-livesync-data
       - /var/lib/docker/volumes/wg-easy_etc_wireguard/_data:/wg-easy-data
       - /var/lib/docker/volumes/uptime-kuma_uptime-kuma_data/_data:/uptime-kuma-data
+      - /var/lib/docker/volumes/stirling-pdf_data/_data:/stirling-pdf-data
     networks:
       caddy-network: {}
     environment:
