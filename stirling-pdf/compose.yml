@@ -1,0 +1,16 @@
+services:
+  stirling-pdf:
+    image: docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest
+    container_name: stirling-pdf
+    volumes:
+      - stirling-pdf_data:/configs
+    restart: unless-stopped
+    networks:
+      caddy-network: {}
+
+volumes:
+  stirling-pdf_data:
+
+networks:
+  caddy-network:
+    external: true

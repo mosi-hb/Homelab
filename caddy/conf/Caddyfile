@@ -16,3 +16,7 @@ backrest.mosi-hb.com {
 uptime.mosi-hb.com {
   reverse_proxy uptime-kuma:3001
 }
+
+stirling-pdf.mosi-hb.com {
+  reverse_proxy stirling-pdf:8080
+}
