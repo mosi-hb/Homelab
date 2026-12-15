@@ -11,9 +11,13 @@ services:
     container_name: wg-easy
     networks:
       wg:
-          ipv4_address: 10.42.42.42
-          ipv6_address: fdcc:ad94:bacf:61a3::2a
-      caddy-network: {}
+        interface_name: eth0
+        gw_priority: 1
+        ipv4_address: 10.42.42.42
+        ipv6_address: fdcc:ad94:bacf:61a3::2a
+      caddy-network: 
+        interface_name: eth1
+        gw_priority: 0
     volumes:
       - etc_wireguard:/etc/wireguard
       - /lib/modules:/lib/modules:ro

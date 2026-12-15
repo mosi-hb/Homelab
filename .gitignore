@@ -2,3 +2,4 @@
 /backrest/cache/restic
 /backrest/config
 /backrest/data
+/obsidian-livesync/.env
